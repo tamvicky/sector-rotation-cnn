@@ -23,7 +23,6 @@ logs/
 
 # PyTorch
 *.pt
-*.pth
 *.ckpt
 
 # Jupyter Notebook
